@@ -42,7 +42,7 @@ I'm continuously improving my problem-solving skills and software development kn
 
 A web-based gym management application built using ASP.NET Core MVC, Entity Framework Core, SQL Server, and 3-Layer Architecture.
 
-[View Project](https://github.com/MomenMohammed1/Gym-Management-System)
+[View Project](https://github.com/MomenMohammed1/Gym-Mangement-System.git)
 
 ---
 
